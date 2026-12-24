@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm SudikshaOstergaard2064 ☕
 
-<!--
-**SudikshaOstergaard2064/SudikshaOstergaard2064** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Code is poetry. Build engineer.
 
-Here are some ideas to get you started:
+> Good morning, I'm a cloud engineer. Learning in public. Working mostly in Python & Django. Hungarian & Bulgarian speaker. 🌱 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- CSS
+- Linux
+- web performance
+- 🌱 Learning Hindi and Estonian
+- 🎯 Interested in CSS and Linux
+- 🔭 Currently building a browser extension
+- 📍 Based in Madrid, Spain
+- Haskell
+- C & Linux
+- C++ & Python
+- C++
+- Python & FastAPI
+- C
